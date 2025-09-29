@@ -1,0 +1,43 @@
+a = int(input("Enter Your Role Number Between 1-5 : "))
+
+if(a>=1):
+   if(a==1):
+      print("Tamil              : 48")
+      print("English            : 65")
+      print("Physical Science   : 65")
+      print("Mathematics        : 96")
+      print("Biological Science : 88")
+      print("Total Marks Scored : 362")
+      print("Very Good, You Have 'Passed'.")
+   elif(a==2):
+      print("Tamil              : 95")
+      print("English            : 85")
+      print("Physical Science   : 90")
+      print("Mathematics        : 98")
+      print("Biological Science : 90")
+      print("Total Marks Scored : 458")
+      print("Excellent. Congratulations, You Have 'Passed'.")
+   elif(a==3):
+      print("Tamil              : 56")
+      print("English            : 67")
+      print("Physical Science   : 80")
+      print("Mathematics        : 70")
+      print("Biological Science : 60")
+      print("Total Marks Scored : 333")
+      print("Good, You Have 'Passed'.")
+   elif(a==4):
+      print("Tamil              : 95")
+      print("English            : 95")
+      print("Physical Science   : 98")
+      print("Mathematics        : 100")
+      print("Biological Science : 95")
+      print("Total Marks Scored : 483")
+      print("Fantastic, You Have 'Passed'.")
+else:
+      print("Tamil              : 53")
+      print("English            : 69")
+      print("Physical Science   : 85")
+      print("Mathematics        : 38")
+      print("Biological Science : 40")
+      print("Total Marks Scored : 285")
+      print("Poor, You Have 'Failed'.")
